@@ -1,4 +1,4 @@
-Convocatoria(ID_Partido,ID_Equipo,ID_Jugador), clave(ID_Partido,ID_Equipo,ID_Jugador).
+Convocatoria(ID_Convocatoria,ID_Partido,ID_Equipo,ID_Jugador), clave(ID_Convocatoria).
 Equipo(ID_Equipo,Nombre,.ID_Jugador)
 Liga_Equipo(ID_Liga,ID_Equipo),clave(ID_Liga,ID_Equipo).
 Eventos(ID_Evento,ID_Equipo,Fecha),clave(ID_Evento).
